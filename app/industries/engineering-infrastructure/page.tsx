@@ -47,7 +47,7 @@ export default function EngineeringPage() {
         <div className="container-page grid items-center gap-12 lg:grid-cols-2 lg:gap-20">
           <FadeIn>
             <p className="eyebrow">Sector Overview</p>
-            <h2 className="mt-3 text-3xl md:text-4xl">Bespoke Coverage for Capital-Intensive Projects.</h2>
+            <h2 className="mt-3 text-2xl md:text-3xl">Bespoke Coverage for Capital-Intensive Projects.</h2>
             <div className="mt-6 space-y-4 text-sm leading-relaxed text-muted-foreground">
               <p>
                 Large-scale construction and infrastructure projects carry a risk profile that
@@ -93,17 +93,17 @@ export default function EngineeringPage() {
         <div className="container-page">
           <FadeIn className="max-w-2xl">
             <p className="eyebrow">Risk Profile</p>
-            <h2 className="mt-3 text-3xl md:text-5xl">Understanding the Engineering Risk Landscape.</h2>
+            <h2 className="mt-3 text-2xl md:text-4xl">Understanding the Engineering Risk Landscape.</h2>
           </FadeIn>
           <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {cards.map((c, i) => (
               <FadeIn key={c.title} delay={i * 0.07}>
                 <div className="h-full rounded-sm border border-white/15 bg-white/5 p-6 backdrop-blur-sm transition-all hover:border-brand-red/50 hover:bg-white/10">
                   <div className="grid h-10 w-10 place-items-center rounded-full border border-white/20">
-                    <c.icon className="h-5 w-5" />
+                    <c.icon className="h-4 w-4" />
                   </div>
-                  <h3 className="mt-5 text-sm font-bold uppercase tracking-wider">{c.title}</h3>
-                  <p className="mt-3 text-sm text-white/70">{c.desc}</p>
+                  <h3 className="mt-5 text-xs font-bold uppercase tracking-wider">{c.title}</h3>
+                  <p className="mt-3 text-xs text-white/70">{c.desc}</p>
                 </div>
               </FadeIn>
             ))}
@@ -116,8 +116,8 @@ export default function EngineeringPage() {
         <div className="container-page">
           <FadeIn className="max-w-2xl">
             <p className="eyebrow">Coverage Capabilities</p>
-            <h2 className="mt-3 text-3xl md:text-4xl">Structured Solutions Across the Project Lifecycle.</h2>
-            <p className="mt-4 text-sm text-muted-foreground">
+            <h2 className="mt-3 text-2xl md:text-3xl">Structured Solutions Across the Project Lifecycle.</h2>
+            <p className="mt-4 text-xs text-muted-foreground">
               From construction commencement through commissioning to long-term operational
               insurance, we structure programmes that evolve with your project and remain fit for
               purpose at every stage.
@@ -128,10 +128,10 @@ export default function EngineeringPage() {
               <FadeIn key={cap.title} delay={i * 0.07}>
                 <div className="h-full rounded-sm border border-border p-6 transition-all hover:border-brand-red/40 hover:shadow-sm">
                   <div className="grid h-10 w-10 place-items-center rounded-full bg-cream text-navy">
-                    <cap.icon className="h-5 w-5" />
+                    <cap.icon className="h-4 w-4" />
                   </div>
-                  <h3 className="mt-5 text-sm font-bold text-navy">{cap.title}</h3>
-                  <p className="mt-3 text-sm text-muted-foreground">{cap.desc}</p>
+                  <h3 className="mt-5 text-xs font-bold text-navy">{cap.title}</h3>
+                  <p className="mt-3 text-xs text-muted-foreground">{cap.desc}</p>
                 </div>
               </FadeIn>
             ))}

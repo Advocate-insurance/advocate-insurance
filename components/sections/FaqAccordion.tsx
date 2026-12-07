@@ -14,7 +14,7 @@ function FAQEntry({ q, a, defaultOpen }: FaqItem & { defaultOpen: boolean }) {
         className="flex w-full items-center justify-between gap-4 px-6 py-5 text-left"
         aria-expanded={open}
       >
-        <span className="text-sm font-semibold text-navy md:text-base">{q}</span>
+        <span className="text-xs font-semibold text-navy md:text-sm">{q}</span>
         <ChevronDown
           className={`h-4 w-4 shrink-0 text-brand-red transition-transform ${open ? 'rotate-180' : ''}`}
         />
@@ -28,7 +28,7 @@ function FAQEntry({ q, a, defaultOpen }: FaqItem & { defaultOpen: boolean }) {
             transition={{ duration: 0.25 }}
             className="overflow-hidden"
           >
-            <p className="px-6 pb-5 text-sm text-muted-foreground">{a}</p>
+            <p className="px-6 pb-5 text-xs text-muted-foreground">{a}</p>
           </motion.div>
         )}
       </AnimatePresence>

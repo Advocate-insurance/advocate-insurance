@@ -1,16 +1,58 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
-import { Shield, AlertTriangle, Users, Briefcase, Globe2, Award, ArrowRight } from 'lucide-react'
+import type { ComponentType } from 'react'
+import {
+  ShieldCheck,
+  Boxes,
+  Users,
+  Globe,
+  Target,
+  Landmark,
+  ArrowRight,
+} from 'lucide-react'
 import { FadeIn } from '@/components/animations/FadeIn'
 import { PageHero } from '@/components/sections/PageHero'
 import { CTASection } from '@/components/sections/CTASection'
-import type { IconCard } from '@/types'
 
 export const metadata: Metadata = {
   title: 'Industries',
   description:
     'Risk advisory, insurance placement, and claims advocacy for energy, marine, aviation, and engineering infrastructure clients.',
+}
+
+function MarketCapabilityIcon({ className = 'h-6 w-6 text-navy' }: { className?: string }) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.6"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      className={className}
+      aria-hidden="true"
+    >
+      <circle cx="12" cy="6" r="2.2" />
+      <circle cx="7" cy="8.5" r="1.8" />
+      <circle cx="17" cy="8.5" r="1.8" />
+      <circle cx="12" cy="18" r="3" />
+      <path d="M12 14v1" />
+      <path d="M12 21v1" />
+      <path d="M8.5 18h1" />
+      <path d="M14.5 18h1" />
+      <path d="M9.5 15.5l.8.8" />
+      <path d="M13.7 19.7l.8.8" />
+      <path d="M14.5 15.5l-.8.8" />
+      <path d="M10.3 19.7l-.8.8" />
+    </svg>
+  )
+}
+
+interface IndustryBlock {
+  icon: ComponentType<{ className?: string }>
+  title: string
+  desc: string
 }
 
 interface IndustrySection {
@@ -19,100 +61,187 @@ interface IndustrySection {
   image: string
   buttonLabel: string
   buttonTo: string
-  blocks: IconCard[]
+  blocks: IndustryBlock[]
 }
 
 const industries: IndustrySection[] = [
   {
-    eyebrow: 'Energy',
+    eyebrow: 'ENERGY',
     title: 'Managing Risk Across\nComplex Energy Operations.',
-    image: '/images/industry-energy.jpg',
-    buttonLabel: 'Explore Energy Risk Solutions',
+    image: '/images/energy.png',
+    buttonLabel: 'Explore Marine Risk Solutions',
     buttonTo: '/industries/energy',
     blocks: [
-      { icon: Shield, title: 'Sector Challenges', desc: 'Concentration of high-value assets in remote and offshore locations, volatile commodity markets, complex regulatory requirements, and significant environmental liability.' },
-      { icon: AlertTriangle, title: 'Risk Environment', desc: 'Blowout and well control, fire and explosion, business interruption from equipment failure, pipeline and transportation liability, and political risk in operating jurisdictions.' },
-      { icon: Users, title: 'Our Approach', desc: 'Technical underwriting submissions, structured programme design across property damage, business interruption, and liability, supported by specialist claims advocacy when losses occur.' },
-      { icon: Award, title: 'Market Capability', desc: "Access to Lloyd's of London, international energy markets, and local Nigerian capacity for combined local and international programme placements." },
+      {
+        icon: ShieldCheck,
+        title: 'Sector Challenges',
+        desc: 'Energy operations face significant exposure from assets concentration, operational liabilities, supply chain dependence, and evolving regulatory requirements.',
+      },
+      {
+        icon: Boxes,
+        title: 'Risk Environment',
+        desc: 'Global supply chains, offshore activities, cargo movement, and maritime infrastructure create dynamic and interconnected risk profiles.',
+      },
+      {
+        icon: Users,
+        title: 'AIB Approach',
+        desc: 'Our team works with clients to structure marine insurance programmes, evaluate exposures, and support recovery through claims advocacy when incidents occur.',
+      },
+      {
+        icon: MarketCapabilityIcon,
+        title: 'Market Capability',
+        desc: 'Access to specialist marine markets supporting cargo, hull, logistics, and offshore operations.',
+      },
     ],
   },
   {
-    eyebrow: 'Marine',
-    title: 'Supporting Critical Maritime\nOperations.',
-    image: '/images/industry-marine.jpg',
+    eyebrow: 'MARINE',
+    title: 'Supporting Critical Aviation\nOperations.',
+    image: '/images/marine.png',
     buttonLabel: 'Explore Marine Risk Solutions',
     buttonTo: '/industries/marine',
     blocks: [
-      { icon: Shield, title: 'Sector Challenges', desc: 'Global trade volatility, port congestion risks, complex liability under international maritime law, crew welfare obligations, and evolving IMO environmental regulations.' },
-      { icon: AlertTriangle, title: 'Risk Environment', desc: "Hull and machinery damage, cargo loss and contamination, P&I liability, charterers' liability, offshore construction and installation risk, and port operational exposures." },
-      { icon: Users, title: 'Our Approach', desc: 'Programme design aligned with international marine markets and IMO standards, structured across hull, cargo, and liability lines, with active claims management when incidents occur.' },
-      { icon: Award, title: 'Market Capability', desc: "Access to Lloyd's marine markets, IG P&I Clubs, and international underwriters with strong Nigerian coastal and regional capacity for combined placements." },
+      {
+        icon: ShieldCheck,
+        title: 'Sector Challenges',
+        desc: 'Marine businesses operate within a constantly changing environment influenced by global trade movements, cargo values, vessel operations, regulatory requirements, and port infrastructure dependencies.',
+      },
+      {
+        icon: Boxes,
+        title: 'Risk Environment',
+        desc: 'Cargo transportation, offshore support operations, shipping logistics, terminal activities, and marine infrastructure create layered exposures that often extend across multiple jurisdictions and stakeholders.',
+      },
+      {
+        icon: Users,
+        title: 'AIB Approach',
+        desc: 'Our marine specialists help clients understand operational exposures, evaluate insurance requirements, and secure solutions aligned with the realities of international trade and maritime operations.',
+      },
+      {
+        icon: MarketCapabilityIcon,
+        title: 'Market Capability',
+        desc: 'Access to specialist marine insurers supporting cargo, hull, logistics, offshore energy support, terminal operations, marine liabilities, and international transit exposures.',
+      },
     ],
   },
   {
-    eyebrow: 'Aviation',
-    title: 'Supporting Safety-Critical\nAviation Programmes.',
-    image: '/images/industry-aviation.jpg',
+    eyebrow: 'AVIATION',
+    title: 'Managing Risk Across\nComplex Energy Operations.',
+    image: '/images/aviation.png',
     buttonLabel: 'Discuss Aviation Risk Exposure',
     buttonTo: '/industries/aviation',
     blocks: [
-      { icon: Shield, title: 'Sector Challenges', desc: 'Strict ICAO regulatory compliance, high-value fleet assets, third-party liability across multiple jurisdictions, and demanding maintenance and operational safety obligations.' },
-      { icon: AlertTriangle, title: 'Risk Environment', desc: 'Hull and total loss, passenger and third-party liability, product liability, airport operational exposure, MRO and ground handling risk, and crew-related claims.' },
-      { icon: Users, title: 'Our Approach', desc: 'Structured aviation programme design covering hull, liability, and ancillary coverages, with specialist market access and proactive claims advocacy support throughout the policy period.' },
-      { icon: Award, title: 'Market Capability', desc: "Access to leading aviation insurance markets including Lloyd's and dedicated international underwriting capacity for commercial, charter, and general aviation operations." },
+      {
+        icon: ShieldCheck,
+        title: 'Sector Challenges',
+        desc: 'The aviation sector demands exceptional standards of safety, operational reliability, regulatory compliance, and asset protection. Organizations must manage risks involving aircraft, passengers, infrastructure, third-party liabilities, and operational continuity.',
+      },
+      {
+        icon: Boxes,
+        title: 'Risk Environment',
+        desc: 'Airlines, airport operators, maintenance providers, aviation service companies, and ground handling organizations operate within highly regulated environments where operational interruptions can have immediate financial and reputational consequences.',
+      },
+      {
+        icon: Users,
+        title: 'AIB Approach',
+        desc: 'AIB helps aviation organizations structure protection strategies that align with operational requirements, regulatory expectations, and long-term business objectives while maintaining access to specialist market expertise.',
+      },
+      {
+        icon: MarketCapabilityIcon,
+        title: 'Market Capability',
+        desc: 'Access to specialist marine markets supporting cargo, hull, logistics, and offshore operations.',
+      },
     ],
   },
   {
-    eyebrow: 'Engineering & Infrastructure',
+    eyebrow: 'ENGINEERING & INFRASTRUCTURE',
     title: 'Supporting Major Projects\nAnd Long-Term Development.',
-    image: '/images/industry-infrastructure.jpg',
+    image: '/images/engineering_&_infrastructure.png',
     buttonLabel: 'Explore Infrastructure Risk Solutions',
     buttonTo: '/industries/engineering-infrastructure',
     blocks: [
-      { icon: Shield, title: 'Sector Challenges', desc: 'Complex multi-stakeholder project structures, long construction timelines, demanding contractual obligations, natural peril exposure, and significant third-party liability.' },
-      { icon: AlertTriangle, title: 'Risk Environment', desc: "Construction all risks (CAR), erection all risks (EAR), delay in start-up, contractors' plant and equipment, professional indemnity, and wrap-up liability." },
-      { icon: Users, title: 'Our Approach', desc: 'Bespoke programme structuring for project-specific risk profiles, including delay in start-up and post-completion operational coverage, with active claims support throughout.' },
-      { icon: Award, title: 'Market Capability', desc: 'Access to specialist construction and engineering markets, project finance-compliant programme design, and transition support to long-term operational asset coverage.' },
+      {
+        icon: ShieldCheck,
+        title: 'Sector Challenges',
+        desc: 'Large-scale construction and infrastructure projects involve substantial capital investment, multiple stakeholders, complex contractual obligations, evolving project scopes, and demanding delivery timelines. Risk management is critical throughout the project lifecycle.',
+      },
+      {
+        icon: Boxes,
+        title: 'Risk Environment',
+        desc: 'Engineering and infrastructure developments face exposures related to construction activities, contractor performance, equipment deployment, workforce safety, project delays, and operational commissioning.',
+      },
+      {
+        icon: Users,
+        title: 'AIB Approach',
+        desc: 'We support developers, contractors, investors, and project owners through structured advisory, insurance programme design, market engagement, and claims advocacy tailored to project-specific requirements.',
+      },
+      {
+        icon: MarketCapabilityIcon,
+        title: 'Market Capability',
+        desc: 'Access to specialist engineering and construction markets supporting major developments, infrastructure projects, contractor operations, plant and equipment, and operational transition risks.',
+      },
     ],
   },
 ]
 
-const whyAib: IconCard[] = [
-  { icon: Shield, title: 'Risk Advisory', desc: 'Helping clients build effective risk management strategy.' },
-  { icon: Briefcase, title: 'Market Execution', desc: 'Engaging insurers to secure terms and capacity.' },
-  { icon: Users, title: 'Claims Advocacy', desc: 'Supporting clients in protecting business continuity.' },
-  { icon: Globe2, title: 'Global Capacity', desc: 'Access to specialist insurers in local and international markets.' },
-  { icon: Award, title: 'Industry Expertise', desc: 'Knowledge that drives better risk outcomes.' },
+const whyAib = [
+  {
+    icon: Globe,
+    title: 'Risk Advisory',
+    desc: 'Providing clarity on exposures and risk management strategy.',
+  },
+  {
+    icon: ShieldCheck,
+    title: 'Market Execution',
+    desc: 'Engaging markets to secure competitive terms and capacity.',
+  },
+  {
+    icon: Users,
+    title: 'Claims Advocacy',
+    desc: 'Supporting recovery and protecting business continuity.',
+  },
+  {
+    icon: Target,
+    title: 'Global Capacity',
+    desc: 'Access to specialist insurers in local and international markets.',
+  },
+  {
+    icon: Landmark,
+    title: 'Industry Expertise',
+    desc: 'Deep sector knowledge that drives better risk outcomes.',
+  },
 ]
 
 export default function IndustriesPage() {
   return (
     <>
       <PageHero
-        eyebrow="Industries"
+        eyebrow="INDUSTRIES"
         title={
           <>
             Supporting Complex
             <br />
-            Industries Across
+            Industries
             <br />
-            Critical Sectors.
+            Across Critical Sectors.
           </>
         }
-        description="Advocate provides risk advisory, insurance placement, and claims advocacy services tailored to industries operating in complex, capital-intensive, and highly regulated environments."
-        ctaLabel="Discuss Your Industry Risk"
-        image="/images/hero-oil-platform.jpg"
+        description="AIB provides risk advisory, insurance placement, and claims advocacy services tailored to industries operating in complex, capital-intensive, and highly regulated environments."
+        ctaLabel="Discuss Your Industry Risks"
+        image="/images/about-hero.png"
+        contentClassName="-mt-8 md:-mt-12"
+        titleClassName="mt-4 text-xl font-normal leading-[1.15] md:text-3xl lg:text-4xl"
+        descriptionClassName="mt-5 text-xs leading-relaxed text-white/80 md:text-sm"
       />
 
       {/* INTRO */}
       <section className="bg-white py-20 md:py-24">
         <div className="container-page mx-auto max-w-3xl text-center">
           <FadeIn>
-            <p className="eyebrow">Sector Expertise</p>
-            <h2 className="mt-3 text-3xl md:text-5xl">Industry Knowledge Matters.</h2>
-            <p className="mt-5 text-muted-foreground">
+            <p className="eyebrow">SECTOR EXPERTISE</p>
+            <h2 className="mt-3 text-2xl md:text-4xl">Industry Knowledge Matters.</h2>
+            <p className="mt-5 text-xs leading-relaxed text-muted-foreground md:text-sm">
               Every industry faces distinct operational challenges, regulatory obligations, and risk
-              exposures. Our sector-focused approach helps structure protection strategies aligned
+              exposures. Our sector-focused approach helps clients secure protection strategies aligned
               with the realities of their operating environment.
             </p>
           </FadeIn>
@@ -132,17 +261,17 @@ export default function IndustriesPage() {
           <div className="container-page">
             <FadeIn className="max-w-2xl">
               <p className="eyebrow">{ind.eyebrow}</p>
-              <h2 className="mt-3 whitespace-pre-line text-3xl md:text-5xl">{ind.title}</h2>
+              <h2 className="mt-3 whitespace-pre-line text-2xl md:text-4xl">{ind.title}</h2>
             </FadeIn>
-            <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
               {ind.blocks.map((b, i) => (
                 <FadeIn key={b.title} delay={i * 0.07}>
-                  <div className="h-full rounded-sm border border-white/15 bg-white/5 p-6 backdrop-blur-sm transition-all hover:border-brand-red/50 hover:bg-white/10">
-                    <div className="grid h-10 w-10 place-items-center rounded-full border border-white/20">
-                      <b.icon className="h-5 w-5" />
+                  <div className="h-full rounded-sm border border-white/30 bg-white/5 p-6 text-center backdrop-blur-sm transition-all hover:border-brand-red/50 hover:bg-white/10">
+                    <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-white text-navy shadow-sm">
+                      <b.icon className="h-6 w-6 text-navy" />
                     </div>
-                    <h3 className="mt-5 text-sm font-bold uppercase tracking-wider">{b.title}</h3>
-                    <p className="mt-3 text-sm text-white/70">{b.desc}</p>
+                    <h3 className="mt-5 text-sm font-bold text-white">{b.title}</h3>
+                    <p className="mt-3 text-xs leading-relaxed text-white/70">{b.desc}</p>
                   </div>
                 </FadeIn>
               ))}
@@ -150,26 +279,26 @@ export default function IndustriesPage() {
             <FadeIn delay={0.3}>
               <Link
                 href={ind.buttonTo}
-                className="group mt-8 inline-flex items-center gap-2 rounded-sm border border-brand-red bg-transparent px-6 py-3.5 text-sm font-semibold text-brand-red transition-colors hover:bg-brand-red hover:text-white"
+                className="group mt-10 inline-flex items-center gap-2 rounded-sm border border-brand-red bg-navy-deep/80 px-6 py-3.5 text-xs font-semibold text-white transition-all hover:bg-brand-red"
               >
                 {ind.buttonLabel}
-                <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+                <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
               </Link>
             </FadeIn>
           </div>
         </section>
       ))}
 
-      {/* WHY Advocate */}
-      <section className="bg-white py-20 md:py-28">
-        <div className="container-page mx-auto max-w-3xl text-center">
-          <FadeIn>
-            <p className="eyebrow">Why Advocate</p>
-            <h2 className="mt-3 text-3xl md:text-5xl">
+      {/* WHY AIB */}
+      <section className="bg-navy-deep py-20 text-white md:py-28">
+        <div className="container-page">
+          <FadeIn className="mx-auto max-w-3xl text-center">
+            <p className="eyebrow">WHY AIB</p>
+            <h2 className="mt-3 text-2xl md:text-4xl text-white">
               A Consistent Approach Across Complex Industries.
             </h2>
-            <p className="mt-5 text-muted-foreground">
-              Within each industry sector, a unique challenge, our disciplined approach remains
+            <p className="mt-5 text-xs leading-relaxed text-white/70 md:text-sm">
+              While each industry presents unique challenges, our disciplined approach remains
               consistent: understand exposure, structure protection, engage markets effectively, and
               support recovery when it matters most.
             </p>
@@ -177,14 +306,12 @@ export default function IndustriesPage() {
           <div className="mt-14 grid gap-8 text-left sm:grid-cols-2 lg:grid-cols-5">
             {whyAib.map((w, i) => (
               <FadeIn key={w.title} delay={i * 0.06}>
-                <div>
-                  <div className="grid h-10 w-10 place-items-center rounded-full border border-navy/20 text-navy">
+                <div className={i > 0 ? 'lg:border-l lg:border-white/10 lg:pl-8' : ''}>
+                  <div className="flex h-12 w-12 items-center justify-center rounded-full border border-white/30 text-white">
                     <w.icon className="h-5 w-5" />
                   </div>
-                  <h3 className="mt-4 text-sm font-bold uppercase tracking-wider text-navy">
-                    {w.title}
-                  </h3>
-                  <p className="mt-2 text-sm text-muted-foreground">{w.desc}</p>
+                  <h3 className="mt-5 text-sm font-bold text-white">{w.title}</h3>
+                  <p className="mt-2 text-xs leading-relaxed text-white/70">{w.desc}</p>
                 </div>
               </FadeIn>
             ))}
@@ -193,9 +320,11 @@ export default function IndustriesPage() {
       </section>
 
       <CTASection
-        eyebrow="Industry Engagement"
+        eyebrow="CONSULTATION & ENGAGEMENT"
         title="Let's Discuss Your Risk Strategy."
         description="Engage with our team to explore risk advisory, insurance placement, and claims advocacy solutions tailored to your organization."
+        ctaLabel="REQUEST CONSULTATION"
+        image="/images/industry_all_cta_background.png"
       />
     </>
   )

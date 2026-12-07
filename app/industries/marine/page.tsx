@@ -47,7 +47,7 @@ export default function MarinePage() {
         <div className="container-page grid items-center gap-12 lg:grid-cols-2 lg:gap-20">
           <FadeIn>
             <p className="eyebrow">Sector Overview</p>
-            <h2 className="mt-3 text-3xl md:text-4xl">Technical Expertise Across the Maritime Sector.</h2>
+            <h2 className="mt-3 text-2xl md:text-3xl">Technical Expertise Across the Maritime Sector.</h2>
             <div className="mt-6 space-y-4 text-sm leading-relaxed text-muted-foreground">
               <p>
                 Maritime operations span a uniquely broad risk spectrum — from the physical exposure
@@ -91,17 +91,17 @@ export default function MarinePage() {
         <div className="container-page">
           <FadeIn className="max-w-2xl">
             <p className="eyebrow">Risk Profile</p>
-            <h2 className="mt-3 text-3xl md:text-5xl">Understanding the Marine Risk Landscape.</h2>
+            <h2 className="mt-3 text-2xl md:text-4xl">Understanding the Marine Risk Landscape.</h2>
           </FadeIn>
           <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {cards.map((c, i) => (
               <FadeIn key={c.title} delay={i * 0.07}>
                 <div className="h-full rounded-sm border border-white/15 bg-white/5 p-6 backdrop-blur-sm transition-all hover:border-brand-red/50 hover:bg-white/10">
                   <div className="grid h-10 w-10 place-items-center rounded-full border border-white/20">
-                    <c.icon className="h-5 w-5" />
+                    <c.icon className="h-4 w-4" />
                   </div>
-                  <h3 className="mt-5 text-sm font-bold uppercase tracking-wider">{c.title}</h3>
-                  <p className="mt-3 text-sm text-white/70">{c.desc}</p>
+                  <h3 className="mt-5 text-xs font-bold uppercase tracking-wider">{c.title}</h3>
+                  <p className="mt-3 text-xs text-white/70">{c.desc}</p>
                 </div>
               </FadeIn>
             ))}
@@ -114,8 +114,8 @@ export default function MarinePage() {
         <div className="container-page">
           <FadeIn className="max-w-2xl">
             <p className="eyebrow">Coverage Capabilities</p>
-            <h2 className="mt-3 text-3xl md:text-4xl">Marine Solutions Across Vessels, Cargo, and Liability.</h2>
-            <p className="mt-4 text-sm text-muted-foreground">
+            <h2 className="mt-3 text-2xl md:text-3xl">Marine Solutions Across Vessels, Cargo, and Liability.</h2>
+            <p className="mt-4 text-xs text-muted-foreground">
               We engage specialist marine markets to structure programmes that address the real
               exposure profile of your operations — not off-the-shelf wordings applied without
               context.
@@ -126,10 +126,10 @@ export default function MarinePage() {
               <FadeIn key={cap.title} delay={i * 0.07}>
                 <div className="h-full rounded-sm border border-border p-6 transition-all hover:border-brand-red/40 hover:shadow-sm">
                   <div className="grid h-10 w-10 place-items-center rounded-full bg-cream text-navy">
-                    <cap.icon className="h-5 w-5" />
+                    <cap.icon className="h-4 w-4" />
                   </div>
-                  <h3 className="mt-5 text-sm font-bold text-navy">{cap.title}</h3>
-                  <p className="mt-3 text-sm text-muted-foreground">{cap.desc}</p>
+                  <h3 className="mt-5 text-xs font-bold text-navy">{cap.title}</h3>
+                  <p className="mt-3 text-xs text-muted-foreground">{cap.desc}</p>
                 </div>
               </FadeIn>
             ))}

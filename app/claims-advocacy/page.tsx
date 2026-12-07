@@ -92,12 +92,12 @@ export default function ClaimsAdvocacyPage() {
         <div className="container-page">
           <FadeIn className="max-w-2xl">
             <p className="eyebrow">Claims Process</p>
-            <h2 className="mt-3 text-3xl md:text-5xl">
+            <h2 className="mt-3 text-2xl md:text-4xl">
               A Structured Framework
               <br />
               For Recovery.
             </h2>
-            <p className="mt-5 text-muted-foreground">
+            <p className="mt-5 text-sm text-muted-foreground">
               Every claim requires technical understanding, disciplined documentation, stakeholder
               coordination, and active engagement. Our process is designed to support clients from
               incident notification through final settlement.
@@ -108,12 +108,12 @@ export default function ClaimsAdvocacyPage() {
               <FadeIn key={s.title} delay={i * 0.06}>
                 <div className="h-full rounded-sm bg-cream p-6 transition-shadow hover:shadow-md">
                   <div className="grid h-10 w-10 place-items-center rounded-full border border-navy/15 text-navy">
-                    <s.icon className="h-5 w-5" />
+                    <s.icon className="h-4 w-4" />
                   </div>
-                  <h3 className="mt-4 text-sm font-bold uppercase tracking-wider text-navy">
+                  <h3 className="mt-4 text-xs font-bold uppercase tracking-wider text-navy">
                     {s.title}
                   </h3>
-                  <p className="mt-2 text-sm text-muted-foreground">{s.desc}</p>
+                  <p className="mt-2 text-xs text-muted-foreground">{s.desc}</p>
                 </div>
               </FadeIn>
             ))}
@@ -126,12 +126,12 @@ export default function ClaimsAdvocacyPage() {
         <div className="container-page">
           <FadeIn className="max-w-2xl">
             <p className="eyebrow">Recovery Framework</p>
-            <h2 className="mt-3 text-3xl md:text-5xl">
+            <h2 className="mt-3 text-2xl md:text-4xl">
               Recovery Extends Beyond
               <br />
               Settlement.
             </h2>
-            <p className="mt-5 text-white/70">
+            <p className="mt-5 text-sm text-white/70">
               Effective claims advocacy is not simply about claim submission. It involves protecting
               business continuity, supporting stakeholder confidence, managing financial impact, and
               accelerating operational recovery.
@@ -142,10 +142,10 @@ export default function ClaimsAdvocacyPage() {
               <FadeIn key={f.title} delay={i * 0.06}>
                 <div className="border-t border-white/15 pt-5">
                   <div className="grid h-10 w-10 place-items-center rounded-full border border-white/20">
-                    <f.icon className="h-5 w-5" />
+                    <f.icon className="h-4 w-4" />
                   </div>
-                  <h3 className="mt-4 font-semibold">{f.title}</h3>
-                  <p className="mt-2 text-sm text-white/65">{f.desc}</p>
+                  <h3 className="mt-4 text-sm font-semibold">{f.title}</h3>
+                  <p className="mt-2 text-xs text-white/65">{f.desc}</p>
                 </div>
               </FadeIn>
             ))}
@@ -158,7 +158,7 @@ export default function ClaimsAdvocacyPage() {
         <div className="container-page">
           <FadeIn className="max-w-2xl">
             <p className="eyebrow">Recovery Metrics</p>
-            <h2 className="mt-3 text-3xl md:text-5xl">
+            <h2 className="mt-3 text-2xl md:text-4xl">
               Protecting Client Interests
               <br />
               Throughout The Claims Lifecycle.
@@ -169,12 +169,12 @@ export default function ClaimsAdvocacyPage() {
               <FadeIn key={m.title} delay={i * 0.06}>
                 <div className="h-full rounded-sm bg-white p-6">
                   <div className="grid h-10 w-10 place-items-center rounded-full border border-navy/15 text-navy">
-                    <m.icon className="h-5 w-5" />
+                    <m.icon className="h-4 w-4" />
                   </div>
-                  <h3 className="mt-4 text-sm font-bold uppercase tracking-wider text-navy">
+                  <h3 className="mt-4 text-xs font-bold uppercase tracking-wider text-navy">
                     {m.title}
                   </h3>
-                  <p className="mt-2 text-sm text-muted-foreground">{m.desc}</p>
+                  <p className="mt-2 text-xs text-muted-foreground">{m.desc}</p>
                 </div>
               </FadeIn>
             ))}
@@ -187,7 +187,7 @@ export default function ClaimsAdvocacyPage() {
         <div className="container-page mx-auto max-w-3xl">
           <FadeIn className="mb-10 text-center">
             <p className="eyebrow">Frequently Asked Questions</p>
-            <h2 className="mt-3 text-3xl md:text-4xl">Claims Advocacy, Answered.</h2>
+            <h2 className="mt-3 text-2xl md:text-3xl">Claims Advocacy, Answered.</h2>
           </FadeIn>
           <FadeIn>
             <FaqAccordion faqs={faqs} />

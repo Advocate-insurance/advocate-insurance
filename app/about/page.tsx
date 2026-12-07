@@ -70,12 +70,12 @@ export default function AboutPage() {
         <div className="container-page grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
           <FadeIn>
             <p className="eyebrow">Who We Are</p>
-            <h2 className="mt-3 text-3xl md:text-5xl">
+            <h2 className="mt-3 text-2xl md:text-4xl">
               Built on Trust.
               <br />
               Focused on Protection.
             </h2>
-            <div className="mt-6 space-y-4 text-muted-foreground">
+            <div className="mt-6 space-y-4 text-sm text-muted-foreground">
               <p>
                 Advocate Insurance Brokers is an independent insurance brokerage and risk advisory
                 firm committed to helping organizations identify, manage, and transfer risk
@@ -111,8 +111,8 @@ export default function AboutPage() {
         <div className="container-page mx-auto max-w-3xl text-center">
           <FadeIn>
             <p className="eyebrow">Our Approach</p>
-            <h2 className="mt-3 text-3xl md:text-5xl">A Structured Approach to Risk.</h2>
-            <p className="mt-5 text-muted-foreground">
+            <h2 className="mt-3 text-2xl md:text-4xl">A Structured Approach to Risk.</h2>
+            <p className="mt-5 text-sm text-muted-foreground">
               Every programme is guided by a disciplined framework designed to identify exposures,
               optimize protection strategies, and support long-term business continuity.
             </p>
@@ -122,12 +122,12 @@ export default function AboutPage() {
               <FadeIn key={a.title} delay={i * 0.07}>
                 <div className="h-full rounded-sm bg-white p-6 shadow-sm transition-shadow hover:shadow-lg">
                   <div className="grid h-10 w-10 place-items-center rounded-full border border-navy/15 text-navy">
-                    <a.icon className="h-5 w-5" />
+                    <a.icon className="h-4 w-4" />
                   </div>
-                  <h3 className="mt-4 text-sm font-bold uppercase tracking-wider text-navy">
+                  <h3 className="mt-4 text-xs font-bold uppercase tracking-wider text-navy">
                     {a.title}
                   </h3>
-                  <p className="mt-2 text-sm text-muted-foreground">{a.desc}</p>
+                  <p className="mt-2 text-xs text-muted-foreground">{a.desc}</p>
                 </div>
               </FadeIn>
             ))}
@@ -140,12 +140,12 @@ export default function AboutPage() {
         <div className="container-page">
           <FadeIn className="max-w-2xl">
             <p className="eyebrow">Leadership &amp; Experience</p>
-            <h2 className="mt-3 text-3xl md:text-5xl">
+            <h2 className="mt-3 text-2xl md:text-4xl">
               Experienced Advisors.
               <br />
               Trusted Representation.
             </h2>
-            <p className="mt-5 text-white/70">
+            <p className="mt-5 text-sm text-white/70">
               Governance, professional accountability, and stakeholder context drive how we represent
               clients and engage with insurance markets locally and internationally.
             </p>
@@ -157,8 +157,8 @@ export default function AboutPage() {
                   <div className="grid h-9 w-9 place-items-center rounded-full bg-white text-xs font-bold text-navy">
                     {l.num}
                   </div>
-                  <h3 className="mt-5 text-sm font-bold uppercase tracking-wider">{l.title}</h3>
-                  <p className="mt-3 text-sm text-white/70">{l.desc}</p>
+                  <h3 className="mt-5 text-xs font-bold uppercase tracking-wider">{l.title}</h3>
+                  <p className="mt-3 text-xs text-white/70">{l.desc}</p>
                 </div>
               </FadeIn>
             ))}
@@ -171,12 +171,12 @@ export default function AboutPage() {
         <div className="container-page">
           <FadeIn className="max-w-2xl">
             <p className="eyebrow">Industry Footprint</p>
-            <h2 className="mt-3 text-3xl md:text-5xl">
+            <h2 className="mt-3 text-2xl md:text-4xl">
               Supporting Complex
               <br />
               Operating Environments.
             </h2>
-            <p className="mt-5 text-muted-foreground">
+            <p className="mt-5 text-sm text-muted-foreground">
               Our experience spans sectors where operational complexity, asset concentration, and
               risk exposure require structured advisory support and disciplined market engagement.
             </p>
@@ -195,8 +195,8 @@ export default function AboutPage() {
                     />
                   </div>
                   <div className="bg-white p-5">
-                    <h3 className="font-semibold text-navy">{s.name}</h3>
-                    <p className="mt-1 text-sm text-muted-foreground">{s.desc}</p>
+                    <h3 className="text-sm font-semibold text-navy">{s.name}</h3>
+                    <p className="mt-1 text-xs text-muted-foreground">{s.desc}</p>
                   </div>
                 </div>
               </FadeIn>
@@ -210,12 +210,12 @@ export default function AboutPage() {
         <div className="container-page">
           <FadeIn className="max-w-2xl">
             <p className="eyebrow">Why Us</p>
-            <h2 className="mt-3 text-3xl md:text-5xl">
+            <h2 className="mt-3 text-2xl md:text-4xl">
               Confidence Through
               <br />
               Expertise.
             </h2>
-            <p className="mt-5 text-muted-foreground">
+            <p className="mt-5 text-sm text-muted-foreground">
               Organizations choose Advocate because effective risk management requires more than insurance
               placement. It requires strategic thinking, market insight, and long-term partnership.
             </p>
@@ -225,12 +225,12 @@ export default function AboutPage() {
               <FadeIn key={c.title} delay={i * 0.07}>
                 <div>
                   <div className="grid h-10 w-10 place-items-center rounded-full border border-navy/15 text-navy">
-                    <c.icon className="h-5 w-5" />
+                    <c.icon className="h-4 w-4" />
                   </div>
-                  <h3 className="mt-4 text-sm font-bold uppercase tracking-wider text-navy">
+                  <h3 className="mt-4 text-xs font-bold uppercase tracking-wider text-navy">
                     {c.title}
                   </h3>
-                  <p className="mt-2 text-sm text-muted-foreground">{c.desc}</p>
+                  <p className="mt-2 text-xs text-muted-foreground">{c.desc}</p>
                 </div>
               </FadeIn>
             ))}
@@ -243,12 +243,12 @@ export default function AboutPage() {
         <div className="container-page">
           <FadeIn className="max-w-2xl">
             <p className="eyebrow">Global Capacity &amp; Market Access</p>
-            <h2 className="mt-3 text-3xl md:text-5xl">
+            <h2 className="mt-3 text-2xl md:text-4xl">
               Accessing Local Expertise
               <br />
               and International Capacity
             </h2>
-            <p className="mt-5 text-white/70">
+            <p className="mt-5 text-sm text-white/70">
               Combining local market expertise with international capacity, our specialist placement
               teams support complex industrial programmes.
             </p>
@@ -263,10 +263,10 @@ export default function AboutPage() {
               <FadeIn key={g.title} delay={i * 0.06}>
                 <div className="border-t border-white/15 pt-5">
                   <div className="grid h-10 w-10 place-items-center rounded-full border border-white/20">
-                    <g.icon className="h-5 w-5" />
+                    <g.icon className="h-4 w-4" />
                   </div>
-                  <h3 className="mt-4 font-semibold">{g.title}</h3>
-                  <p className="mt-2 text-sm text-white/65">{g.desc}</p>
+                  <h3 className="mt-4 text-sm font-semibold">{g.title}</h3>
+                  <p className="mt-2 text-xs text-white/65">{g.desc}</p>
                 </div>
               </FadeIn>
             ))}

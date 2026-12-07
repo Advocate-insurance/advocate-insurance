@@ -51,8 +51,8 @@ export function IndustryContactForm({ industry }: IndustryContactFormProps) {
       <div className="container-page mx-auto max-w-2xl">
         <FadeIn>
           <p className="eyebrow">Get In Touch</p>
-          <h2 className="mt-3 text-3xl md:text-4xl">Discuss Your {industry} Risk Exposure.</h2>
-          <p className="mt-4 text-sm text-muted-foreground">
+          <h2 className="mt-3 text-2xl md:text-3xl">Discuss Your {industry} Risk Exposure.</h2>
+          <p className="mt-4 text-xs text-muted-foreground">
             Complete the form below and a member of our team will contact you to discuss your
             requirements and next steps.
           </p>
@@ -135,10 +135,10 @@ export function IndustryContactForm({ industry }: IndustryContactFormProps) {
               <button
                 type="submit"
                 disabled={submitting}
-                className="group inline-flex w-full items-center justify-center gap-3 rounded-sm bg-brand-red py-4 text-sm font-semibold text-white transition-colors hover:bg-brand-red-hover disabled:opacity-60"
+                className="group inline-flex w-full items-center justify-center gap-3 rounded-sm bg-brand-red py-3.5 text-xs font-semibold text-white transition-colors hover:bg-brand-red-hover disabled:opacity-60"
               >
                 {submitting ? 'Submitting...' : 'Submit Enquiry'}
-                <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+                <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
               </button>
             </div>
           </form>

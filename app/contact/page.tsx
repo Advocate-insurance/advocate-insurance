@@ -75,28 +75,28 @@ export default function ContactPage() {
                 <p className="text-xs font-bold uppercase tracking-widest text-navy">
                   Business Enquiries
                 </p>
-                <div className="mt-5 flex items-center justify-between text-sm">
+                <div className="mt-5 flex items-center justify-between text-xs">
                   <span className="font-semibold text-navy">Monday &ndash; Friday</span>
                   <span className="text-muted-foreground">8:00 AM &ndash; 5:00 PM</span>
                 </div>
                 <div className="mt-6 space-y-4">
                   <div className="flex items-start gap-3">
                     <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-navy-deep text-white">
-                      <Phone className="h-4 w-4" />
+                      <Phone className="h-3.5 w-3.5" />
                     </span>
                     <div className="min-w-0">
-                      <p className="text-sm font-semibold text-navy">Phone</p>
-                      <p className="text-sm text-muted-foreground">+234 9131036089</p>
-                      <p className="text-sm text-muted-foreground">+234 8087281548</p>
+                      <p className="text-xs font-semibold text-navy">Phone</p>
+                      <p className="text-xs text-muted-foreground">+234 9131036089</p>
+                      <p className="text-xs text-muted-foreground">+234 8087281548</p>
                     </div>
                   </div>
                   <div className="flex items-start gap-3">
                     <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-navy-deep text-white">
-                      <Mail className="h-4 w-4" />
+                      <Mail className="h-3.5 w-3.5" />
                     </span>
                     <div className="min-w-0">
-                      <p className="text-sm font-semibold text-navy">Email</p>
-                      <p className="text-sm text-muted-foreground">info@aibltd.insure</p>
+                      <p className="text-xs font-semibold text-navy">Email</p>
+                      <p className="text-xs text-muted-foreground">info@aibltd.insure</p>
                     </div>
                   </div>
                 </div>
@@ -117,7 +117,7 @@ export default function ContactPage() {
                         height={112}
                         className="h-28 w-28 shrink-0 rounded-sm object-cover"
                       />
-                      <div className="min-w-0 text-sm">
+                      <div className="min-w-0 text-xs">
                         <p className="font-bold text-brand-red">{o.title}</p>
                         <p className="mt-2 text-muted-foreground">{o.address}</p>
                         <p className="mt-2 text-muted-foreground">{o.phone}</p>
@@ -137,17 +137,17 @@ export default function ContactPage() {
         <div className="container-page">
           <FadeIn className="max-w-2xl">
             <p className="eyebrow">Why Contact Advocate</p>
-            <h2 className="mt-3 text-3xl md:text-5xl">We Deliver More Than Insurance.</h2>
+            <h2 className="mt-3 text-2xl md:text-4xl">We Deliver More Than Insurance.</h2>
           </FadeIn>
           <div className="mt-14 grid gap-x-6 gap-y-12 text-center sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5">
             {benefits.map((b, i) => (
               <FadeIn key={b.title} delay={i * 0.07}>
                 <div className="flex flex-col items-center">
                   <div className="grid h-12 w-12 place-items-center rounded-full border border-white/25">
-                    <b.icon className="h-5 w-5" />
+                    <b.icon className="h-4 w-4" />
                   </div>
-                  <h3 className="mt-5 font-semibold">{b.title}</h3>
-                  <p className="mt-2 text-sm text-white/65">{b.desc}</p>
+                  <h3 className="mt-5 text-sm font-semibold">{b.title}</h3>
+                  <p className="mt-2 text-xs text-white/65">{b.desc}</p>
                 </div>
               </FadeIn>
             ))}

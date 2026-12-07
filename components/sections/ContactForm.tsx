@@ -69,7 +69,7 @@ export function ContactForm() {
   return (
     <div className="rounded-sm bg-white p-7 shadow-sm md:p-10">
       <p className="eyebrow">Request a Consultation</p>
-      <h2 className="mt-3 text-3xl md:text-4xl">Tell Us About Your Requirements.</h2>
+      <h2 className="mt-3 text-2xl md:text-3xl">Tell Us About Your Requirements.</h2>
       <p className="mt-4 text-sm text-muted-foreground">
         Complete the enquiry form and a member of our team will contact you to discuss your
         objectives and next steps.
@@ -202,10 +202,10 @@ export function ContactForm() {
           <button
             type="submit"
             disabled={submitting}
-            className="group inline-flex w-full items-center justify-center gap-3 rounded-sm bg-navy-deep py-4 text-sm font-semibold text-white transition-colors hover:bg-navy disabled:opacity-60"
+            className="group inline-flex w-full items-center justify-center gap-3 rounded-sm bg-navy-deep py-3.5 text-xs font-semibold text-white transition-colors hover:bg-navy disabled:opacity-60"
           >
             {submitting ? 'Submitting...' : 'Submit Enquiry'}
-            <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+            <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
           </button>
         </div>
       </form>

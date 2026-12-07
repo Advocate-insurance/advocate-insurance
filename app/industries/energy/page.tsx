@@ -1,135 +1,235 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
-import { Shield, AlertTriangle, Users, Award, Flame, Globe2, TrendingUp, ClipboardCheck } from 'lucide-react'
+import Link from 'next/link'
+import { Check } from 'lucide-react'
 import { FadeIn } from '@/components/animations/FadeIn'
 import { PageHero } from '@/components/sections/PageHero'
-import { IndustryContactForm } from '@/components/sections/IndustryContactForm'
-import type { IconCard } from '@/types'
 
 export const metadata: Metadata = {
   title: 'Energy Risk Advisory',
   description:
-    'Structured risk advisory, insurance placement, and claims advocacy for upstream, midstream, and downstream energy operations.',
+    'Structured risk advisory, insurance placement, and claims advocacy for upstream, midstream, downstream, and power generation operations.',
 }
 
-const cards: IconCard[] = [
-  { icon: Shield, title: 'Sector Challenges', desc: 'Concentration of high-value assets in remote and offshore locations, volatile commodity markets, complex cross-border regulatory requirements, and significant environmental and third-party liability exposure.' },
-  { icon: AlertTriangle, title: 'Risk Environment', desc: 'Blowout and well control incidents, fire and explosion, property damage and business interruption, pipeline and transportation liability, equipment failure, and political risk in operating jurisdictions.' },
-  { icon: Users, title: 'Advocate Approach', desc: 'Detailed technical underwriting submissions, structured programme design across property damage, business interruption, and liability lines, underpinned by specialist claims advocacy when losses arise.' },
-  { icon: Award, title: 'Market Capability', desc: "Access to Lloyd's of London, international energy markets, and local Nigerian capacity — enabling combined local and international programme placements aligned with regulatory requirements." },
+const keyRiskExposures = [
+  'Well control & blowout',
+  'Fire and explosion',
+  'Machinery breakdown',
+  'Property damage',
+  'Business interruption',
+  'Pipeline liability',
+  'Environmental liability',
+  'Third-party liability',
+  'Political risks',
+  'Cargo/transit risks',
 ]
 
-const capabilities: IconCard[] = [
-  { icon: Flame, title: 'Well Control & Blowout', desc: 'Well control, blowout, operator’s extra expense, and comprehensive property damage coverage for exploration and production operations onshore and offshore.' },
-  { icon: Globe2, title: 'Property & Business Interruption', desc: 'Refinery and facility property damage, machinery breakdown, and business interruption protection across midstream and downstream infrastructure.' },
-  { icon: TrendingUp, title: 'Environmental Liability', desc: 'Environmental impairment, pollution, and third-party liability programmes for energy operations exposed to complex regulatory obligations.' },
-  { icon: ClipboardCheck, title: 'Pipeline & Transportation', desc: 'Pipeline liability, product contamination, and transit coverage across midstream transportation and storage infrastructure.' },
+const coverageSegments = [
+  {
+    title: 'Upstream',
+    items: [
+      'Control of Well',
+      'Blowout & Cratering',
+      'Offshore Property',
+      'Mobile Drilling Units',
+      'Hull & Machinery',
+      'Protection & Indemnity',
+      'Third-Party Liability',
+    ],
+  },
+  {
+    title: 'Midstream',
+    items: [
+      'Pipelines',
+      'Storage Facilities',
+      'Product Transit',
+      'Terminal Operations',
+      'Property Damage',
+      'Machinery Breakdown',
+      'Business Interruption',
+    ],
+  },
+  {
+    title: 'Downstream',
+    items: [
+      'Refineries',
+      'Petrochemical Plants',
+      'Tank Farms',
+      'Distribution Facilities',
+      'Product Contamination',
+      'Public & Products Liab.',
+      'Environmental Liability',
+    ],
+  },
+  {
+    title: 'Power Generation',
+    items: [
+      'Conventional Plants',
+      'Independent Power (IPP)',
+      'Gas Turbine Operations',
+      'Transmission Infra.',
+      'Machinery Breakdown',
+      'Delay in Start-Up',
+      'Business Interruption',
+    ],
+  },
+]
+
+const clientReasons = [
+  'Specialist energy sector expertise',
+  'Structured risk advisory',
+  'Access to local and international insurance markets',
+  'Regulatory compliance support',
+  'Contract and lease review advisory',
+  'Dedicated claims advocacy',
 ]
 
 export default function EnergyPage() {
   return (
     <>
       <PageHero
-        eyebrow="Energy"
+        eyebrow="ENERGY RISK ADVISORY"
         title={
           <>
             Protecting Capital Projects and
             <br />
-            Long-Term Infrastructure Assets.
+            Long-Term Energy Assets
           </>
         }
-        description="Advocate provides technically structured risk advisory, insurance placement, and claims advocacy services for upstream, midstream, downstream, and power generation operations across the energy sector."
-        image="/images/industry-energy.jpg"
+        description="Advocate provides specialist risk advisory, insurance placement, and claims advocacy for upstream, midstream, downstream, and power generation operations. We help energy companies protect critical assets, manage operational risks, and access specialist insurance capacity from local and international markets."
+        ctaLabel="Discuss Your Industry Risks"
+        ctaTo="/contact"
+        image="/images/energy-hero.png"
+        titleClassName="mt-4 text-2xl font-normal leading-[1.15] md:text-4xl lg:text-5xl"
+        descriptionClassName="mt-6 text-xs leading-relaxed text-white/80 md:text-sm max-w-2xl"
       />
 
-      {/* OVERVIEW */}
+      {/* SECTOR OVERVIEW */}
       <section className="bg-white py-20 md:py-24">
-        <div className="container-page grid items-center gap-12 lg:grid-cols-2 lg:gap-20">
+        <div className="container-page grid items-start gap-10 md:grid-cols-2 lg:gap-16">
           <FadeIn>
-            <p className="eyebrow">Sector Overview</p>
-            <h2 className="mt-3 text-3xl md:text-4xl">Deep Expertise Across the Energy Value Chain.</h2>
-            <div className="mt-6 space-y-4 text-sm leading-relaxed text-muted-foreground">
-              <p>
-                Energy operations involve some of the most technically complex and high-severity risk
-                exposures of any industry. From exploration and production in remote offshore
-                environments to midstream transportation infrastructure and large-scale downstream
-                refining facilities, the sector demands insurance programmes that are not only
-                comprehensive but technically precise.
-              </p>
-              <p>
-                Advocate&apos;s energy practice brings deep sector understanding to every client engagement.
-                We work with operators, contractors, and asset owners across upstream, midstream,
-                downstream, and power generation segments to structure programmes that accurately
-                reflect exposure, satisfy regulatory requirements, and provide meaningful financial
-                protection when losses occur.
-              </p>
-              <p>
-                Our approach begins with a thorough technical assessment of your operations, assets,
-                and risk profile. We engage specialist underwriters with genuine sector knowledge —
-                not generalist markets — to structure coverages that hold up at claims time and
-                deliver value throughout the policy lifecycle.
-              </p>
-            </div>
+            <p className="eyebrow">SECTOR OVERVIEW</p>
+            <h2 className="mt-3 text-2xl leading-tight text-navy md:text-3xl lg:text-4xl">
+              Specialist Risk
+              <br />
+              Solutions Across the
+              <br />
+              Energy Value Chain
+            </h2>
           </FadeIn>
-          <FadeIn delay={0.15}>
-            <Image
-              src="/images/industry-energy.jpg"
-              alt="Energy operations"
-              width={800}
-              height={600}
-              className="h-80 w-full rounded-sm object-cover shadow-md lg:h-96"
-            />
-          </FadeIn>
-        </div>
-      </section>
-
-      {/* RISK PROFILE CARDS */}
-      <section className="relative isolate overflow-hidden py-20 text-white md:py-28">
-        <div className="absolute inset-0 -z-10">
-          <Image src="/images/hero-oil-platform.jpg" alt="" fill className="object-cover" sizes="100vw" />
-          <div className="absolute inset-0 bg-navy-deep/85" />
-        </div>
-        <div className="container-page">
-          <FadeIn className="max-w-2xl">
-            <p className="eyebrow">Risk Profile</p>
-            <h2 className="mt-3 text-3xl md:text-5xl">Understanding the Energy Risk Landscape.</h2>
-          </FadeIn>
-          <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-            {cards.map((c, i) => (
-              <FadeIn key={c.title} delay={i * 0.07}>
-                <div className="h-full rounded-sm border border-white/15 bg-white/5 p-6 backdrop-blur-sm transition-all hover:border-brand-red/50 hover:bg-white/10">
-                  <div className="grid h-10 w-10 place-items-center rounded-full border border-white/20">
-                    <c.icon className="h-5 w-5" />
-                  </div>
-                  <h3 className="mt-5 text-sm font-bold uppercase tracking-wider">{c.title}</h3>
-                  <p className="mt-3 text-sm text-white/70">{c.desc}</p>
-                </div>
-              </FadeIn>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* CAPABILITIES */}
-      <section className="bg-white py-20 md:py-24">
-        <div className="container-page">
-          <FadeIn className="max-w-2xl">
-            <p className="eyebrow">Coverage Capabilities</p>
-            <h2 className="mt-3 text-3xl md:text-4xl">Structured Solutions Across the Energy Sector.</h2>
-            <p className="mt-4 text-sm text-muted-foreground">
-              We design programmes that reflect the specific risk profile of your segment — not
-              generic energy solutions applied uniformly across dissimilar operations.
+          <FadeIn delay={0.1}>
+            <p className="text-xs leading-relaxed text-muted-foreground md:text-sm md:pt-8">
+              Energy operations involve complex, high-value assets and significant operational risks.
+              From exploration and production to pipelines, refineries, terminals, and power
+              generation facilities, organisations require insurance programmes that are technically
+              sound and aligned with their operational exposures.
             </p>
           </FadeIn>
+        </div>
+      </section>
+
+      {/* ENERGY RISK PROFILE */}
+      <section className="relative isolate overflow-hidden py-20 text-white md:py-28">
+        <div className="absolute inset-0 -z-10">
+          <Image
+            src="/images/Risk Profile BG.png"
+            alt="Energy facility at dusk"
+            fill
+            className="object-cover"
+            sizes="100vw"
+          />
+          <div className="absolute inset-0 bg-[#0A1628]/85" />
+        </div>
+        <div className="container-page">
+          <FadeIn className="mx-auto max-w-3xl text-center">
+            <p className="eyebrow">ENERGY RISK PROFILE</p>
+            <h2 className="mt-3 text-2xl text-white md:text-4xl">
+              Understanding Your Risk Environment
+            </h2>
+          </FadeIn>
+
+          <div className="mx-auto mt-12 grid max-w-4xl gap-10 sm:grid-cols-2 lg:gap-16">
+            <FadeIn delay={0.1}>
+              <h3 className="text-base font-bold text-white">Operational Challenges</h3>
+              <p className="mt-4 text-xs leading-relaxed text-white/80 md:text-sm">
+                Energy businesses face high-value assets, remote and offshore operations, complex
+                contractual arrangements, evolving regulatory compliance obligations, and
+                significant business interruption exposures.
+              </p>
+            </FadeIn>
+
+            <FadeIn delay={0.2}>
+              <h3 className="text-base font-bold text-white">Key Risk Exposures</h3>
+              <ul className="mt-4 space-y-2">
+                {keyRiskExposures.map((item) => (
+                  <li key={item} className="flex items-center gap-2.5 text-xs text-white/85 md:text-sm">
+                    <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-brand-red" />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </FadeIn>
+          </div>
+        </div>
+      </section>
+
+      {/* OUR APPROACH & MARKET ACCESS */}
+      <section className="bg-white py-16 md:py-24">
+        <div className="container-page grid gap-10 md:grid-cols-2 lg:gap-16">
+          <FadeIn>
+            <h2 className="text-2xl text-navy md:text-3xl">Our Approach</h2>
+            <p className="mt-4 text-xs leading-relaxed text-muted-foreground md:text-sm">
+              We combine technical risk assessment, structured programme design, specialist market
+              access, and dedicated claims advocacy to deliver insurance solutions tailored to each
+              client&apos;s operations.
+            </p>
+          </FadeIn>
+          <FadeIn delay={0.1}>
+            <h2 className="text-2xl text-navy md:text-3xl">Market Access</h2>
+            <p className="mt-4 text-xs leading-relaxed text-muted-foreground md:text-sm">
+              Through our relationships with specialist insurers, Lloyd&apos;s of London,
+              international markets, and leading Nigerian underwriters, we structure insurance
+              programmes that meet both regulatory and commercial requirements.
+            </p>
+          </FadeIn>
+        </div>
+      </section>
+
+      {/* COVERAGE CAPABILITIES */}
+      <section className="relative isolate overflow-hidden py-20 text-white md:py-28">
+        <div className="absolute inset-0 -z-10">
+          <Image
+            src="/images/Capabilities BG.png"
+            alt="Refinery capabilities background"
+            fill
+            className="object-cover"
+            sizes="100vw"
+          />
+          <div className="absolute inset-0 bg-[#081222]/85" />
+        </div>
+        <div className="container-page">
+          <FadeIn className="mx-auto max-w-3xl text-center">
+            <p className="eyebrow">COVERAGE CAPABILITIES</p>
+            <h2 className="mt-3 text-2xl text-white md:text-4xl">
+              Insurance Solutions Across the Energy Sector
+            </h2>
+          </FadeIn>
+
           <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {capabilities.map((cap, i) => (
-              <FadeIn key={cap.title} delay={i * 0.07}>
-                <div className="h-full rounded-sm border border-border p-6 transition-all hover:border-brand-red/40 hover:shadow-sm">
-                  <div className="grid h-10 w-10 place-items-center rounded-full bg-cream text-navy">
-                    <cap.icon className="h-5 w-5" />
-                  </div>
-                  <h3 className="mt-5 text-sm font-bold text-navy">{cap.title}</h3>
-                  <p className="mt-3 text-sm text-muted-foreground">{cap.desc}</p>
+            {coverageSegments.map((seg, i) => (
+              <FadeIn key={seg.title} delay={i * 0.08}>
+                <div className="h-full rounded-sm border border-white/20 bg-white/5 p-6 backdrop-blur-sm transition-all hover:border-brand-red/50 hover:bg-white/10">
+                  <h3 className="border-b border-white/15 pb-3 text-sm font-bold text-white md:text-base">
+                    {seg.title}
+                  </h3>
+                  <ul className="mt-4 space-y-2.5">
+                    {seg.items.map((item) => (
+                      <li key={item} className="flex items-center gap-2 text-xs text-white/80">
+                        <span className="font-bold text-brand-red select-none">-</span>
+                        <span>{item}</span>
+                      </li>
+                    ))}
+                  </ul>
                 </div>
               </FadeIn>
             ))}
@@ -137,7 +237,71 @@ export default function EnergyPage() {
         </div>
       </section>
 
-      <IndustryContactForm industry="Energy" />
+      {/* WHY ADVOCATE */}
+      <section className="bg-white py-20 md:py-28">
+        <div className="container-page grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
+          <FadeIn className="lg:col-span-5">
+            <p className="eyebrow">WHY ADVOCATE</p>
+            <h2 className="mt-3 text-2xl leading-tight text-navy md:text-4xl">
+              Specialist Expertise for
+              <br />
+              Complex Energy Risks
+            </h2>
+            <p className="mt-5 text-xs leading-relaxed text-muted-foreground md:text-sm">
+              Advocate delivers more than insurance placement. We help clients structure effective
+              insurance programmes, access specialist markets, and provide dedicated claims advocacy
+              when losses occur.
+            </p>
+          </FadeIn>
+
+          <FadeIn delay={0.15} className="lg:col-span-7">
+            <div className="rounded-sm border border-border/70 bg-[#F9FAFB] p-6 sm:p-8 md:p-10 shadow-xs">
+              <h3 className="text-sm font-bold text-navy md:text-base">Why clients choose us</h3>
+              <div className="mt-6 space-y-3.5">
+                {clientReasons.map((reason) => (
+                  <div key={reason} className="flex items-center gap-3">
+                    <Check className="h-4 w-4 shrink-0 text-brand-red" />
+                    <span className="text-xs font-medium text-navy/90 md:text-sm">{reason}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </FadeIn>
+        </div>
+      </section>
+
+      {/* CTA SECTION */}
+      <section className="relative isolate overflow-hidden py-20 text-white md:py-28">
+        <div className="absolute inset-0 -z-10">
+          <Image
+            src="/images/CTA BG.png"
+            alt="Industrial pipeline background"
+            fill
+            className="object-cover"
+            sizes="100vw"
+          />
+          <div className="absolute inset-0 bg-[#0A1628]/80" />
+        </div>
+        <FadeIn className="container-page mx-auto max-w-3xl text-center">
+          <p className="eyebrow">GET IN TOUCH</p>
+          <h2 className="mt-3 text-2xl text-white md:text-4xl">
+            Let&apos;s Discuss Your Risk Strategy.
+          </h2>
+          <p className="mt-4 text-xs leading-relaxed text-white/80 md:text-sm">
+            Whether you are developing new energy infrastructure or operating existing assets, our
+            specialists are ready to discuss your insurance and risk management requirements.
+            Complete the enquiry form below and we&apos;ll be in touch.
+          </p>
+          <div className="mt-8">
+            <Link
+              href="/contact"
+              className="inline-flex items-center justify-center rounded-sm bg-brand-red px-8 py-3.5 text-xs font-semibold uppercase tracking-wider text-white shadow-lg transition-all hover:bg-brand-red-hover"
+            >
+              REQUEST CONSULTATION
+            </Link>
+          </div>
+        </FadeIn>
+      </section>
     </>
   )
 }

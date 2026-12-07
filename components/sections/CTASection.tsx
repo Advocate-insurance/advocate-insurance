@@ -9,6 +9,8 @@ interface CTASectionProps {
   description?: string
   ctaLabel?: string
   ctaTo?: string
+  secondaryCtaLabel?: string
+  secondaryCtaTo?: string
   image?: string
 }
 
@@ -18,6 +20,8 @@ export function CTASection({
   description,
   ctaLabel = 'Request Consultation',
   ctaTo = '/contact',
+  secondaryCtaLabel,
+  secondaryCtaTo = '/contact',
   image = '/images/hero-building.jpg',
 }: CTASectionProps) {
   return (
@@ -28,15 +32,26 @@ export function CTASection({
       </div>
       <FadeIn className="container-page mx-auto max-w-3xl text-center">
         <p className="text-xs font-semibold uppercase tracking-widest text-white/70">{eyebrow}</p>
-        <h2 className="mt-4 text-3xl leading-tight md:text-5xl">{title}</h2>
-        {description && <p className="mt-5 text-base text-white/80 md:text-lg">{description}</p>}
-        <Link
-          href={ctaTo}
-          className="group mt-8 inline-flex items-center gap-2 rounded-sm bg-brand-red px-7 py-4 text-sm font-semibold text-white shadow-lg transition-colors hover:bg-brand-red-hover"
-        >
-          {ctaLabel}
-          <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-        </Link>
+        <h2 className="mt-4 text-2xl leading-tight md:text-4xl">{title}</h2>
+        {description && <p className="mt-5 text-sm text-white/80 md:text-base">{description}</p>}
+        <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
+          <Link
+            href={ctaTo}
+            className="group inline-flex items-center gap-2 rounded-sm bg-brand-red px-6 py-3.5 text-xs font-semibold text-white shadow-lg transition-colors hover:bg-brand-red-hover"
+          >
+            {ctaLabel}
+            <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
+          </Link>
+          {secondaryCtaLabel && (
+            <Link
+              href={secondaryCtaTo}
+              className="group inline-flex items-center gap-2 px-2 py-3.5 text-xs font-semibold text-white transition-colors hover:text-white/80"
+            >
+              {secondaryCtaLabel}
+              <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
+            </Link>
+          )}
+        </div>
       </FadeIn>
     </section>
   )
