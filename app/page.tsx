@@ -427,7 +427,7 @@ export default function HomePage() {
         title="Let's Structure Your Risk Exposure Properly."
         description="Whether you're reviewing your insurance programme, assessing emerging risks, planning business growth, or seeking advice on insurance or claims, our specialists are ready to help you make informed decisions and protect your business."
         ctaLabel="Request a Consultation"
-        image="/images/cta.png"
+        image="advocate-insurance/cta"
       />
     </>
   )

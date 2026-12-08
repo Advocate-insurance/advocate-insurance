@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import Image from 'next/image'
+import { CldImage } from 'next-cloudinary'
 import Link from 'next/link'
 import { Check } from 'lucide-react'
 import { FadeIn } from '@/components/animations/FadeIn'
@@ -99,7 +99,7 @@ export default function EnergyPage() {
         description="Advocate provides specialist risk advisory, insurance placement, and claims advocacy for upstream, midstream, downstream, and power generation operations. We help energy companies protect critical assets, manage operational risks, and access specialist insurance capacity from local and international markets."
         ctaLabel="Discuss Your Industry Risks"
         ctaTo="/contact"
-        image="/images/energy-hero.png"
+        image="advocate-insurance/energy-hero"
         titleClassName="mt-4 text-2xl font-normal leading-[1.15] md:text-4xl lg:text-5xl"
         descriptionClassName="mt-6 text-xs leading-relaxed text-white/80 md:text-sm max-w-2xl"
       />
@@ -131,8 +131,8 @@ export default function EnergyPage() {
       {/* ENERGY RISK PROFILE */}
       <section className="relative isolate overflow-hidden py-20 text-white md:py-28">
         <div className="absolute inset-0 -z-10">
-          <Image
-            src="/images/Risk Profile BG.png"
+          <CldImage
+            src="advocate-insurance/risk-profile-bg"
             alt="Energy facility at dusk"
             fill
             className="object-cover"
@@ -198,8 +198,8 @@ export default function EnergyPage() {
       {/* COVERAGE CAPABILITIES */}
       <section className="relative isolate overflow-hidden py-20 text-white md:py-28">
         <div className="absolute inset-0 -z-10">
-          <Image
-            src="/images/Capabilities BG.png"
+          <CldImage
+            src="advocate-insurance/capabilities-bg"
             alt="Refinery capabilities background"
             fill
             className="object-cover"
@@ -273,8 +273,8 @@ export default function EnergyPage() {
       {/* CTA SECTION */}
       <section className="relative isolate overflow-hidden py-20 text-white md:py-28">
         <div className="absolute inset-0 -z-10">
-          <Image
-            src="/images/CTA BG.png"
+          <CldImage
+            src="advocate-insurance/cta-bg"
             alt="Industrial pipeline background"
             fill
             className="object-cover"

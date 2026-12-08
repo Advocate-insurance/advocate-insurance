@@ -1,6 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
+import { CldImage } from 'next-cloudinary'
 import Image from 'next/image'
 import Link from 'next/link'
 import { ArrowRight } from 'lucide-react'
@@ -16,8 +17,8 @@ export function HomeHero() {
   return (
     <section className="relative isolate flex min-h-screen items-center overflow-hidden bg-navy-deep py-20 text-white md:py-28">
       <div className="absolute inset-0 -z-10">
-        <Image
-          src="/images/Hero-Section-home.png"
+        <CldImage
+          src="advocate-insurance/hero-section-home"
           alt=""
           fill
           priority

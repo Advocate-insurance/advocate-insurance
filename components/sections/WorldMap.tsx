@@ -1,6 +1,6 @@
 'use client'
 
-import Image from 'next/image'
+import { CldImage } from 'next-cloudinary'
 
 // Approximate pixel coordinates on the 1263x582 map.png, centered on Nigeria's
 // hub position, with one destination point per labelled region on the map.
@@ -24,8 +24,8 @@ function arcPath(x1: number, y1: number, x2: number, y2: number) {
 export function WorldMap() {
   return (
     <div className="relative aspect-[1263/582] overflow-hidden rounded-sm border border-white/10">
-      <Image
-        src="/images/map.png"
+      <CldImage
+        src="advocate-insurance/map"
         alt="AIB global market reach, centered on Nigeria"
         fill
         sizes="100vw"

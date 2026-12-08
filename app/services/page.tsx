@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
+import { CldImage } from 'next-cloudinary'
 import {
   Search,
   ClipboardCheck,
@@ -108,7 +109,7 @@ export default function ServicesPage() {
         }
         description="Risk is an inevitable part of doing business. Managing it effectively is what protects performance, preserves continuity, and supports sustainable growth. Advocate Insurance Brokers delivers strategic risk advisory, insurance placement, claims advocacy, and access to specialist insurance markets. We help organisations identify, manage, and transfer complex risks through practical, tailored solutions aligned with their operational objectives and risk appetite."
         ctaLabel="Discuss Your Risk Exposure"
-        image="/images/about-hero.png"
+        image="advocate-insurance/about-hero"
         contentClassName="-mt-8 md:-mt-12"
         titleClassName="mt-4 text-xl font-normal leading-[1.15] md:text-3xl lg:text-4xl"
         descriptionClassName="mt-5 text-xs leading-relaxed text-white/80 md:text-sm"
@@ -249,8 +250,8 @@ export default function ServicesPage() {
           <div className="mt-12 grid items-center gap-10 lg:grid-cols-2">
             <FadeIn>
               <div className="overflow-hidden rounded-sm shadow-xl">
-                <Image
-                  src="/images/claims-advocacy-about.png"
+                <CldImage
+                  src="advocate-insurance/claims-advocacy-about"
                   alt="Engineers reviewing plans"
                   width={800}
                   height={600}
@@ -405,8 +406,8 @@ export default function ServicesPage() {
           </FadeIn>
           <FadeIn delay={0.1}>
             <div className="overflow-hidden rounded-sm shadow-xl">
-              <Image
-                src="/images/industries-about.png"
+              <CldImage
+                src="advocate-insurance/industries-about"
                 alt="Industrial site"
                 width={800}
                 height={600}
@@ -423,7 +424,7 @@ export default function ServicesPage() {
         description="Every organisation faces uncertainty. The difference lies in how effectively those risks are understood, managed, and transferred. Whether you are reviewing your insurance programme, financing major projects, or strengthening your overall risk strategy, our specialists are ready to help."
         ctaLabel="Request a Consultation"
         secondaryCtaLabel="Speak With Our Team"
-        image="/images/cta.png"
+        image="advocate-insurance/cta"
       />
     </>
   )

@@ -4,6 +4,7 @@ import { motion } from 'framer-motion'
 import { ArrowRight } from 'lucide-react'
 import Link from 'next/link'
 import Image from 'next/image'
+import { CldImage } from 'next-cloudinary'
 import type { ReactNode } from 'react'
 
 interface PageHeroProps {
@@ -34,7 +35,11 @@ export function PageHero({
   return (
     <section className="relative isolate overflow-hidden bg-navy-deep py-20 text-white md:py-28">
       <div className="absolute inset-0 -z-10">
-        <Image src={image} alt="" fill priority className="object-cover opacity-50" sizes="100vw" />
+        {image.startsWith('/') ? (
+          <Image src={image} alt="" fill priority className="object-cover opacity-50" sizes="100vw" />
+        ) : (
+          <CldImage src={image} alt="" fill priority className="object-cover opacity-50" sizes="100vw" />
+        )}
         <div className="absolute inset-0 bg-gradient-to-r from-navy-deep via-navy-deep/85 to-navy-deep/30" />
       </div>
 

@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import Image from 'next/image'
+import { CldImage } from 'next-cloudinary'
 import Link from 'next/link'
 import type { ComponentType } from 'react'
 import {
@@ -68,7 +68,7 @@ const industries: IndustrySection[] = [
   {
     eyebrow: 'ENERGY',
     title: 'Managing Risk Across\nComplex Energy Operations.',
-    image: '/images/energy.png',
+    image: 'advocate-insurance/energy',
     buttonLabel: 'Explore Marine Risk Solutions',
     buttonTo: '/industries/energy',
     blocks: [
@@ -97,7 +97,7 @@ const industries: IndustrySection[] = [
   {
     eyebrow: 'MARINE',
     title: 'Supporting Critical Aviation\nOperations.',
-    image: '/images/marine.png',
+    image: 'advocate-insurance/marine',
     buttonLabel: 'Explore Marine Risk Solutions',
     buttonTo: '/industries/marine',
     blocks: [
@@ -126,7 +126,7 @@ const industries: IndustrySection[] = [
   {
     eyebrow: 'AVIATION',
     title: 'Managing Risk Across\nComplex Energy Operations.',
-    image: '/images/aviation.png',
+    image: 'advocate-insurance/aviation',
     buttonLabel: 'Discuss Aviation Risk Exposure',
     buttonTo: '/industries/aviation',
     blocks: [
@@ -155,7 +155,7 @@ const industries: IndustrySection[] = [
   {
     eyebrow: 'ENGINEERING & INFRASTRUCTURE',
     title: 'Supporting Major Projects\nAnd Long-Term Development.',
-    image: '/images/engineering_&_infrastructure.png',
+    image: 'advocate-insurance/engineering-and-infrastructure',
     buttonLabel: 'Explore Infrastructure Risk Solutions',
     buttonTo: '/industries/engineering-infrastructure',
     blocks: [
@@ -227,7 +227,7 @@ export default function IndustriesPage() {
         }
         description="AIB provides risk advisory, insurance placement, and claims advocacy services tailored to industries operating in complex, capital-intensive, and highly regulated environments."
         ctaLabel="Discuss Your Industry Risks"
-        image="/images/about-hero.png"
+        image="advocate-insurance/about-hero"
         contentClassName="-mt-8 md:-mt-12"
         titleClassName="mt-4 text-xl font-normal leading-[1.15] md:text-3xl lg:text-4xl"
         descriptionClassName="mt-5 text-xs leading-relaxed text-white/80 md:text-sm"
@@ -255,7 +255,7 @@ export default function IndustriesPage() {
           className="relative isolate overflow-hidden py-20 text-white md:py-28"
         >
           <div className="absolute inset-0 -z-10">
-            <Image src={ind.image} alt="" fill className="object-cover" sizes="100vw" />
+            <CldImage src={ind.image} alt="" fill className="object-cover" sizes="100vw" />
             <div className="absolute inset-0 bg-navy-deep/80" />
           </div>
           <div className="container-page">
@@ -324,7 +324,7 @@ export default function IndustriesPage() {
         title="Let's Discuss Your Risk Strategy."
         description="Engage with our team to explore risk advisory, insurance placement, and claims advocacy solutions tailored to your organization."
         ctaLabel="REQUEST CONSULTATION"
-        image="/images/industry_all_cta_background.png"
+        image="advocate-insurance/industry-all-cta-background"
       />
     </>
   )

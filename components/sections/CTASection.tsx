@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import Image from 'next/image'
+import { CldImage } from 'next-cloudinary'
 import { ArrowRight } from 'lucide-react'
 import { FadeIn } from '@/components/animations/FadeIn'
 
@@ -27,7 +28,11 @@ export function CTASection({
   return (
     <section className="relative isolate overflow-hidden bg-navy-deep py-20 text-white md:py-28">
       <div className="absolute inset-0 -z-10">
-        <Image src={image} alt="" fill className="object-cover opacity-40" sizes="100vw" />
+        {image.startsWith('/') ? (
+          <Image src={image} alt="" fill className="object-cover opacity-40" sizes="100vw" />
+        ) : (
+          <CldImage src={image} alt="" fill className="object-cover opacity-40" sizes="100vw" />
+        )}
         <div className="absolute inset-0 bg-navy-deep/70" />
       </div>
       <FadeIn className="container-page mx-auto max-w-3xl text-center">
