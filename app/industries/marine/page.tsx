@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { CldImage } from 'next-cloudinary'
+import Image from 'next/image'
 import Link from 'next/link'
 import {
   ArrowRight,
@@ -29,9 +29,9 @@ export const metadata: Metadata = {
     'Specialist risk advisory, insurance placement, and claims advocacy for shipowners, operators, charterers, cargo interests, terminal operators, and offshore contractors.',
 }
 
-const HERO_IMAGE = 'advocate-insurance/marine-hero'
-const LANDSCAPE_IMAGE = 'advocate-insurance/marine-landscape'
-const CTA_IMAGE = 'advocate-insurance/marine-cta'
+const HERO_IMAGE = '/images/industry%20Marine-Hero-Bg-Image.png'
+const LANDSCAPE_IMAGE = '/images/industry%20Marine-Right-Image.png'
+const CTA_IMAGE = '/images/industry%20Marine-CTA%20BG.png'
 
 type Item = { icon: LucideIcon; title: string; desc: string }
 
@@ -158,7 +158,7 @@ export default function MarinePage() {
             </div>
           </FadeIn>
           <FadeIn delay={0.15} className="lg:col-span-4">
-            <CldImage
+            <Image
               src={LANDSCAPE_IMAGE}
               alt="Container port with cranes at sunset"
               width={700}
@@ -231,7 +231,7 @@ export default function MarinePage() {
       {/* MARINE INSURANCE SOLUTIONS */}
       <section className="relative isolate overflow-hidden bg-navy-deep py-20 text-white md:py-24">
         <div className="absolute inset-0 -z-10">
-          <CldImage src={HERO_IMAGE} alt="" fill className="object-cover opacity-10" sizes="100vw" />
+          <Image src={HERO_IMAGE} alt="" fill className="object-cover opacity-10" sizes="100vw" />
           <div className="absolute inset-0 bg-navy-deep/80" />
         </div>
         <div className="container-page">
@@ -324,7 +324,7 @@ export default function MarinePage() {
       {/* CTA */}
       <section className="relative isolate overflow-hidden bg-navy-deep py-20 text-white md:py-28">
         <div className="absolute inset-0 -z-10">
-          <CldImage src={CTA_IMAGE} alt="" fill className="object-cover opacity-40" sizes="100vw" />
+          <Image src={CTA_IMAGE} alt="" fill className="object-cover opacity-40" sizes="100vw" />
           <div className="absolute inset-0 bg-navy-deep/80" />
         </div>
         <FadeIn className="container-page mx-auto max-w-3xl text-center">
