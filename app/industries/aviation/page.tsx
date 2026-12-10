@@ -66,12 +66,12 @@ const framework: Item[] = [
 ]
 
 const subsectors = [
-  { title: 'Commercial Shipping', desc: 'Fleets, bulk carriers, tankers, container vessels, and cargo liner operators.' },
-  { title: 'Offshore Oil & Gas', desc: 'Exploration assets, offshore supply vessels (OSVs), tugs, and drillships.' },
-  { title: 'Ports & Terminals', desc: 'Port infrastructure, drydock facilities, and stevedoring risk environments.' },
-  { title: 'Fishing & Aquaculture', desc: 'Commercial trawlers, processing vessels, and specialized aquaculture enclosures.' },
-  { title: 'Superyachts & Leisure Marine', desc: 'Superyachts, prestige charter vessels, and luxury marina facilities.' },
-  { title: 'Marine Contractors', desc: 'Dredging fleets, cable-laying, subsea pipe-laying, and salvage engineers.' },
+  { title: 'Commercial Airlines', desc: 'Scheduled passenger carriers, regional airlines, and air cargo operators.' },
+  { title: 'Charter & Business Aviation', desc: 'Charter operators, corporate flight departments, and private aircraft owners.' },
+  { title: 'Aircraft Lessors & Financiers', desc: 'Lessors, lenders, and asset managers protecting interests in leased and financed aircraft.' },
+  { title: 'Airports & Ground Services', desc: 'Airport authorities, fixed base operators (FBOs), ground handlers, and refuelling providers.' },
+  { title: 'MRO & Aerospace Manufacturing', desc: 'Maintenance, repair, and overhaul providers, component builders, and avionics manufacturers.' },
+  { title: 'Unmanned Aircraft Systems (UAS)', desc: 'Commercial drone operators for inspection, aerial mapping, surveying, and cargo delivery.' },
 ]
 
 const coverage: { icon: LucideIcon; title: string; items: string[] }[] = [
@@ -318,11 +318,11 @@ export default function AviationPage() {
           <FadeIn className="max-w-2xl">
             <p className="eyebrow">SECTORS SERVED</p>
             <h2 className="mt-3 text-2xl text-navy md:text-3xl lg:text-4xl">
-              Industry Expertise Across Maritime Subsectors
+              Industry Expertise Across Aviation Subsectors
             </h2>
             <p className="mt-4 text-xs leading-relaxed text-muted-foreground md:text-sm">
               Advocate provides proactive advice and custom structures designed for the operational
-              demands of distinct maritime domains.
+              demands of distinct aviation and aerospace domains.
             </p>
           </FadeIn>
           <div className="mt-10 grid gap-4 md:grid-cols-2">
@@ -367,7 +367,7 @@ export default function AviationPage() {
             </h2>
             <p className="mt-4 text-xs leading-relaxed text-white/75 md:text-sm">
               Advocate structures comprehensive programs across highly specialized risk markets to
-              deliver uninterrupted maritime and aviation operations.
+              deliver uninterrupted aviation operations.
             </p>
           </FadeIn>
           <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
@@ -428,10 +428,10 @@ export default function AviationPage() {
         <FadeIn className="container-page mx-auto max-w-3xl text-center">
           <p className="eyebrow">GET IN TOUCH</p>
           <h2 className="mt-3 text-2xl text-white md:text-4xl">
-            Discuss Your Marine Insurance Requirements
+            Discuss Your Aviation Insurance Requirements
           </h2>
           <p className="mt-4 text-xs leading-relaxed text-white/85 md:text-sm">
-            Our specialist marine risk advisory and brokerage team stands ready to audit your current
+            Our specialist aviation risk advisory and brokerage team stands ready to audit your current
             coverages, explore global capacity, and craft tailored risk-transfer frameworks.
           </p>
           <div className="mt-8">
@@ -439,7 +439,7 @@ export default function AviationPage() {
               href="/contact"
               className="group inline-flex items-center gap-2 rounded-sm bg-white px-6 py-3 text-xs font-semibold text-brand-red shadow-lg transition-colors hover:bg-white/90"
             >
-              Contact Our Marine Team
+              Contact Our Aviation Team
               <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
             </Link>
           </div>
